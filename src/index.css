@@ -1,0 +1,13 @@
+@import "tailwindcss";
+/* .container{
+  margin: auto;
+  background-color: rgb(240, 255, 240);
+ width: 80vw;
+ padding: 25px;
+} */
+body{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+
